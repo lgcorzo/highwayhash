@@ -45,7 +45,7 @@ func ExampleNew() {
 	checksum := hash.Sum(nil)
 	fmt.Println(hex.EncodeToString(checksum))
 
-	// Output: 0a379f2bd8c9c1c6a501f3c327ce7efd10d98148d2c5c787d59b3171970daa65
+	// Output: 0e0259d0863dde12e55994f7dcbb7114928c57affb1565c75f154338e79d5962
 }
 
 // ExampleNew64 shows how to use HighwayHash-64 to implement a content-addressable storage.
