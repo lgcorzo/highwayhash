@@ -14,7 +14,7 @@ Maintained fork of [minio/highwayhash](https://github.com/minio/highwayhash). It
 ## 🛡️ Dark Gravity Factory: Technological Sovereignty & Security Rationale
 
 ### 1. Architectural Role in Dark Gravity
-In the **Dark Gravity Autonomous CA/CD Software Factory (V7.2 / V7.3)**, Native Go and assembly HighwayHash processing exceeding 10 GB/s per core for stream indexing and AST symbol verification under strict RAM bounds.
+In the **Dark Gravity Autonomous CA/CD Software Factory**, Native Go and assembly HighwayHash processing exceeding 10 GB/s per core for stream indexing and AST symbol verification under strict RAM bounds.
 
 ### 2. Supply-Chain Sovereignty & Independent Maintenance
 - **Insulation from Upstream License Closures:** When upstream open-source projects close distributions or alter licensing terms, Dark Gravity maintains **semantic mirrors and patched forks** to reduce dependency on upstream commercial distribution shifts.
